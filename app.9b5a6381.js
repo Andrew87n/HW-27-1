@@ -7,4 +7,4 @@ var t,e=arguments[3];!function(e,r){"object"==typeof exports&&"object"==typeof m
 },{"handlebars/dist/handlebars.runtime":"pAws"}],"A2T1":[function(require,module,exports) {
 "use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.products=void 0;var e=r(require("./stadium.hbs"));function r(e){return e&&e.__esModule?e:{default:e}}const o=exports.products=[{id:1,name:"Laptop",price:1500,description:"A high-performance laptop for all your needs."},{id:2,name:"Smartphone",price:700,description:"A modern smartphone with an excellent camera."},{id:3,name:"Headphones",price:200,description:"Noise-cancelling headphones for better focus."}],t=document.querySelector(".list");t.innerHTML=(0,e.default)({products:o});
 },{"./stadium.hbs":"xbJg"}]},{},["A2T1"], null)
-//# sourceMappingURL=/handlebars/app.9b5a6381.js.map
+//# sourceMappingURL=/HW-27-1/app.9b5a6381.js.map
